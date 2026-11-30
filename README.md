@@ -1,0 +1,20 @@
+### Khadi Akbar Mulyadi
+
+Informatics graduate from Universitas Gunadarma, based in Bogor, Indonesia.
+I work on computer networks and technical support, and build web apps with
+React, Node.js, and Python.
+
+Portfolio: [khadiam.netlify.app](https://khadiam.netlify.app) ·
+LinkedIn: [in/khadiam](https://www.linkedin.com/in/khadiam)
+
+**Projects**
+
+- [Learning Insight](https://github.com/KhadiAM/CAPSTONE): learning dashboard with a React frontend and an Express + SQLite auth API (ASAH capstone)
+- [Pilah Sampah Yuk!](https://github.com/KhadiAM/edukasi-sampah): drag-and-drop game that teaches kids to sort waste
+- [Rekomendasi Berita](https://github.com/KhadiAM/PI_Khadi-Akbar-Mulyadi): news recommender with TF-IDF, cosine similarity, and K-Means
+- [Fragrans](https://github.com/KhadiAM/fragrans): perfume store front-end in plain HTML, CSS, and JavaScript
+
+**Tools I use**
+
+Networking: Cisco switches and routers, LAN/WLAN troubleshooting, Linux servers ·
+Web: JavaScript, React, Node.js, Express · Data: Python, Flask, scikit-learn, MySQL, PostgreSQL
