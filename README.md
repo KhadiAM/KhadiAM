@@ -9,6 +9,7 @@ LinkedIn: [in/khadiam](https://www.linkedin.com/in/khadiam)
 
 **Projects**
 
+- [VLSM Planner](https://github.com/KhadiAM/vlsm-planner): splits an IPv4 block with VLSM and generates Cisco router, switch, and DHCP config ([try it](https://khadiam.github.io/vlsm-planner/))
 - [Learning Insight](https://github.com/KhadiAM/CAPSTONE): learning dashboard with a React frontend and an Express + SQLite auth API (ASAH capstone)
 - [Pilah Sampah Yuk!](https://github.com/KhadiAM/edukasi-sampah): drag-and-drop game that teaches kids to sort waste
 - [Rekomendasi Berita](https://github.com/KhadiAM/PI_Khadi-Akbar-Mulyadi): news recommender with TF-IDF, cosine similarity, and K-Means
